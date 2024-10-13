@@ -1,3 +1,25 @@
 - [Home](Home)
-- [Introduction](Introduction)
-- [Assumptions and Constraints](Assumptions-and-Constrains)
+- **Design Document**
+  - [Introduction](Design-document/Introduction)
+  - **Assumptions and Constraints**
+    - [Assumptions](Design-document/Assumptions)
+    - [Constraints](Design-document/Constraints)
+  - [General System Description](Design-document/General-System-Description)
+    - [System Context](Design-document/System-Context)
+    - [Infrastructure Architecture Design](Design-document/Infrastructure-Architecture-design)
+    - [Environments Design](Design-document/Environments-design)
+    - [Release Strategy](Design-document/Release-strategy)
+  - **Functional Requirements**
+    - [Security](Design-document/Security)
+    - [Availability and Reliability](Design-document/Availability-and-reliability)
+    - [Recoverability](Design-document/Recoverability)
+    - [Business Continuity](Design-document/Business-Continuity)
+    - [Cost Management](Design-document/Cost-management)
+  - **Non-functional Requirements**
+    - [System Maintenance and Support](Design-document/System-maintenance-and-support)
+    - [Software Modelling](Design-document/Software-modelling)
+      - [Use Case and Sequential Model](Design-document/Use-Case-and-Sequential-model)
+      - [Entity Relationship Diagram](Design-document/Entity-relationship-diagram)
+      - [Data Flow Diagram](Design-document/Data-flow-diagram)
+  - [Software Quality Assurance (SQA) Requirements](Design-document/SQA-requirements)
+  - [Test Plan](Design-document/Test-plan)
