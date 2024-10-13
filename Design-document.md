@@ -1,4 +1,5 @@
-# **Product Description**
+# **Introduction**
+
 IE Bank Corp is currently upgrading its bank account management system to enhance functionality and improve user experience. This software upgrade is being developed to meet new business requirements and ensure better application performance through User Acceptance Testing (UAT) before production deployment.
 
 **Why the software is being developed:**
