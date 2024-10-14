@@ -407,6 +407,16 @@ System maintenance and support ensure the system runs smoothly with minimal down
 **Monitoring and Log Management**
 * Requirement: The system must use Azure Monitor and Azure Application Insights to track performance, logs, and errors, ensuring rapid
 
+# Software Modeling 
+
+**Use Case and Sequential model**
+
+**1. Create account**
+
+<img width="805" alt="Screenshot 2024-10-14 at 19 07 50" src="https://github.com/user-attachments/assets/0f915397-1028-44a2-8010-6d2ce966b579">
+
+
+
 
 
 
