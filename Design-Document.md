@@ -222,6 +222,14 @@ The release strategy is designed to ensure smooth transitions between the differ
 
 In the event of a failed deployment in UAT or production, the previous working version of the application is rolled back using Azure App Service Deployment Slots. This ensures minimal downtime and quick recovery from any issues.
 
+# Non-functional requirements
+
+## Security
+
+The security of the IE Bank Corp bank account management system is critical to ensure the confidentiality, integrity, and availability of sensitive banking data. The following are the five key non-functional security requirements that apply across all environments: local development, cloud development, UAT, and production.
+
+
+
 
 
 
