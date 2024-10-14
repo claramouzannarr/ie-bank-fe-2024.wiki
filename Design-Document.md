@@ -168,8 +168,8 @@ The proposed system requires three primary environments to ensure smooth develop
 
 **Components:**
  * **Frontend:** Deployed on Azure App Service, running the Vue.js frontend with auto-scaling configurations similar to production.
- * **Backend:**Deployed on Azure App Service as well, running the Flask API.
- * **Database:**Uses Azure PostgreSQL, just like in production, allowing for integration testing.
+ * **Backend:** Deployed on Azure App Service as well, running the Flask API.
+ * **DataBase:** Uses Azure PostgreSQL, just like in production, allowing for integration testing.
  * **Monitoring:** Azure Application Insights is enabled to monitor performance and logs, though it may not be as intensive as in production.
 
 ### **3. User Acceptance Test (UAT) Environment**
@@ -184,7 +184,43 @@ The proposed system requires three primary environments to ensure smooth develop
  * **Security:** Azure AD is used for authentication, ensuring that only authorized testers can access the environment.
  * **Secrets Management:** Azure Key Vault provides secure credentials for the backend to access the database and other services.
 
+## Release Strategy
 
+The release strategy is designed to ensure smooth transitions between the different environments—local development, cloud development, UAT, and production—with minimal disruptions and seamless deployments. This strategy leverages GitHub Actions for Continuous Integration/Continuous Deployment (CI/CD) and Azure Pipelines for cloud resource provisioning.
+
+### **1. Local Development**
+
+**Development Process:** Developers work on feature branches in their local environments. Once a feature is completed, it is committed to a GitHub feature branch.
+
+**GitHub Actions:** Automated testing is triggered by GitHub Actions, running unit tests and lint checks to ensure code quality before merging to the development branch.
+
+### 2. Cloud Development
+
+**Automatic Deployment: **Once the feature passes local testing, a pull request is made to the development branch. Upon approval, the code is automatically deployed to the Cloud Development Environment using GitHub Actions and Azure Pipelines.
+
+**Integration Testing:** In this environment, integration tests are run to validate the interactions between the frontend, backend, and database. Azure Application Insights collects metrics on performance and logs any errors.
+
+### 3. User Acceptance Testing (UAT)
+
+**Pull Request to Main:** After integration testing, a pull request is made to the main branch. Upon approval, the application is automatically deployed to the UAT environment.
+
+**Deployment to UAT:** GitHub Actions handles the deployment to Azure App Service for both the frontend and backend, while the database setup is managed by Azure Pipelines. 
+
+**Testing and Validation:** Business analysts and testers access the application in the UAT environment, using Azure AD for authentication. They test the new features, checking for any bugs or performance issues. Azure Application Insights continues to monitor the system, providing real-time feedback on application performance and any issues.
+
+### 4. Production Release
+
+**Final Merge to Production:** After passing UAT, the feature branch is merged into the production branch.
+
+**Deployment to Production:** Azure Pipelines automatically deploys the frontend and backend to Azure App Service. The Azure PostgreSQL database is used for live data, and Azure Key Vault ensures secure access to sensitive credentials.
+
+**Rollback Plan:** Azure App Service Deployment Slots are used to stage the new release before swapping it into production. This allows for quick rollbacks in case of any issues with the new deployment.
+
+**Monitoring and Performance:** Azure Application Insights provides real-time monitoring of the production environment, alerting the team of any critical issues or performance bottlenecks.
+
+### 5. Rollback Strategy
+
+In the event of a failed deployment in UAT or production, the previous working version of the application is rolled back using Azure App Service Deployment Slots. This ensures minimal downtime and quick recovery from any issues.
 
 
 
