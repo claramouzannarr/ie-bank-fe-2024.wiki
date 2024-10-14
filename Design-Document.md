@@ -345,7 +345,7 @@ Recoverability focuses on the ability of the system to restore operations and mi
 * Application: Quarterly disaster recovery simulations will be conducted to ensure that the system and personnel are prepared.
 
 **NFR15: Continuous Monitoring of System Health**
-*Requirement: Azure Monitor will track system performance and alert administrators immediately if a failure occurs, ensuring swift recovery actions are initiated.
+* Requirement: Azure Monitor will track system performance and alert administrators immediately if a failure occurs, ensuring swift recovery actions are initiated.
 * Application: Monitoring tools will detect system anomalies and generate alerts for immediate corrective actions.
 
 
