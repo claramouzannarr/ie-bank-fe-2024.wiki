@@ -423,6 +423,11 @@ System maintenance and support ensure the system runs smoothly with minimal down
 
 <img width="809" alt="Screenshot 2024-10-14 at 19 18 26" src="https://github.com/user-attachments/assets/f74636e6-bffa-4bc1-977d-8df740835bd4">
 
+## Entity relationship diagram 
+
+<img width="548" alt="Screenshot 2024-10-14 at 19 34 44" src="https://github.com/user-attachments/assets/1510670e-cf61-44af-ac3f-4b50ef302813">
+
+
 
 
 
