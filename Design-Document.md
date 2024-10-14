@@ -372,6 +372,31 @@ Business continuity ensures that the organization can maintain essential operati
 * Requirement: The system must meet defined SLAs, ensuring 99.9% uptime and recovery times of less than 30 minutes for critical failures.
 * Application: SLAs will be enforced through Azure’s uptime guarantees and regularly tested.
 
+## Cost Management
+
+Cost management aims to plan and control the budget for cloud resources without compromising performance or availability.
+
+**NFR21: Cost Monitoring and Alerts**
+* Requirement: The system must track all cloud resource costs and alert administrators when monthly spending exceeds €1,000.
+* Application: Managed through Azure Cost Management with detailed cost breakdowns and alerts.
+
+**NFR22: Reserved Instances**
+* Requirement: The system must utilize Reserved Instances for key resources to reduce overall costs by up to 70% compared to on-demand pricing.
+* Application: Reserved instances will be purchased for Azure PostgreSQL and App Services.
+
+**NFR23: Auto-Scaling for Cost Optimization**
+* Requirement: The system must auto-scale resources up or down based on user load to avoid over-provisioning during low-demand periods.
+* Application: Azure’s auto-scaling features will ensure efficient resource usage and minimize costs during low-traffic periods.
+
+**NFR24: API Call Optimization**
+* Requirement: Azure Application Insights API calls must be optimized to stay within free limits where possible, reducing costs associated with additional API requests.
+* Application: Batching API calls and adjusting polling intervals will be used to minimize the number of API requests.
+
+**NFR25: Region-Based Cost Optimization**
+* Requirement: The system must utilize less expensive Azure regions (such as Spain) to reduce hosting costs without impacting performance.
+* Application: Azure Pricing Calculator will be used to compare costs across regions, ensuring that the most cost-effective options are selected.
+
+
 
 
 
