@@ -396,6 +396,17 @@ Cost management aims to plan and control the budget for cloud resources without 
 * Requirement: The system must utilize less expensive Azure regions (such as Spain) to reduce hosting costs without impacting performance.
 * Application: Azure Pricing Calculator will be used to compare costs across regions, ensuring that the most cost-effective options are selected.
 
+## System Maintenance and Support 
+
+System maintenance and support ensure the system runs smoothly with minimal downtime and efficient issue resolution.
+
+**Regular Software Updates**
+* Requirement: The system must apply regular software updates and security patches without disrupting user access.
+* Application: Updates will be scheduled during off-peak hours and applied automatically using Azure’s update management services.
+
+**Monitoring and Log Management**
+* Requirement: The system must use Azure Monitor and Azure Application Insights to track performance, logs, and errors, ensuring rapid
+
 
 
 
