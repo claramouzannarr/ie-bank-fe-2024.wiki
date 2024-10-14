@@ -228,7 +228,7 @@ In the event of a failed deployment in UAT or production, the previous working v
 
 **Account Management**
 
-**FR0: Display Homepage**
+**0. FR0: Display Homepage**
 
 **Description:** The system shall display a homepage with a welcome message, brief information about the platform, and a Manage Accounts button to navigate to the account management section.
 
@@ -270,7 +270,8 @@ In the event of a failed deployment in UAT or production, the previous working v
 
 * **Output: **Display the account information in the frontend interface.
 
-**Traceability Matrix**
+
+> **Traceability Matrix**
 
 <img width="599" alt="Screenshot 2024-10-14 at 18 14 00" src="https://github.com/user-attachments/assets/633f2f4a-3d4f-4304-9e46-66f56b44d141">
 
