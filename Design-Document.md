@@ -415,6 +415,11 @@ System maintenance and support ensure the system runs smoothly with minimal down
 
 <img width="805" alt="Screenshot 2024-10-14 at 19 07 50" src="https://github.com/user-attachments/assets/0f915397-1028-44a2-8010-6d2ce966b579">
 
+**2. Edit account**
+
+<img width="805" alt="Screenshot 2024-10-14 at 19 11 02" src="https://github.com/user-attachments/assets/74ccedca-24ef-4f89-bf27-6989a372c1bb">
+
+
 
 
 
