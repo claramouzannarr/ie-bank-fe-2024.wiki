@@ -224,6 +224,10 @@ In the event of a failed deployment in UAT or production, the previous working v
 
 # Functional requirements
 
+
+
+**Account Management**
+
 **FR0: Display Homepage**
 
 **Description:** The system shall display a homepage with a welcome message, brief information about the platform, and a Manage Accounts button to navigate to the account management section.
@@ -231,8 +235,6 @@ In the event of a failed deployment in UAT or production, the previous working v
 **Input:** No input is required for the homepage itself, but user interaction is needed to click the "Manage Accounts" button.
 
 **Processing:** When the homepage is accessed, the frontend loads the welcome content and displays a call-to-action button for managing accounts.
-
-## **Account Management**
 
 **1. FR1: Account Creation**
 
@@ -268,9 +270,9 @@ In the event of a failed deployment in UAT or production, the previous working v
 
 * **Output: **Display the account information in the frontend interface.
 
-## Traceability Matrix
+**Traceability Matrix**
 
-<img width="620" alt="Screenshot 2024-10-14 at 18 09 55" src="https://github.com/user-attachments/assets/d2f51621-b115-47e3-b2ee-514973b04f1e">
+<img width="599" alt="Screenshot 2024-10-14 at 18 14 00" src="https://github.com/user-attachments/assets/633f2f4a-3d4f-4304-9e46-66f56b44d141">
 
 
 
