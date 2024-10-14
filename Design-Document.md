@@ -429,8 +429,7 @@ System maintenance and support ensure the system runs smoothly with minimal down
 
 ## Data Flow Diagram 
 
-<img width="579" alt="Screenshot 2024-10-14 at 20 10 54" src="https://github.com/user-attachments/assets/83bba2c6-ea81-4416-95be-df7e1d67b045">
-
+<img width="553" alt="Screenshot 2024-10-14 at 20 18 20" src="https://github.com/user-attachments/assets/66af036f-dddd-42a4-9dbd-051917ae8ead">
 
 
 
