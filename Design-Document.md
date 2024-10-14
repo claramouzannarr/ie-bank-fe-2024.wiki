@@ -157,10 +157,10 @@ The proposed system requires three primary environments to ensure smooth develop
 **Purpose**: This environment is used by developers to build and test new features locally before pushing code to the cloud. It is a simplified setup that allows for quick iteration and debugging without the need for cloud services.
 
 **Components:**
-> * **Frontend:** Runs locally on localhost using Vue.js and Node.js.
-> * **Backend:** Also runs on localhost, using Python (Flask) for handling API requests and processing business logic.
-> * **Database:** A local version of the database, typically SQLite, is used for fast, lightweight data storage during development.
-> * **Monitoring:** Minimal monitoring is performed, often through simple console logs or basic local logging systems.
+>   **Frontend:** Runs locally on localhost using Vue.js and Node.js.
+>   **Backend:** Also runs on localhost, using Python (Flask) for handling API requests and processing business logic.
+>   **Database:** A local version of the database, typically SQLite, is used for fast, lightweight data storage during development.
+>   **Monitoring:** Minimal monitoring is performed, often through simple console logs or basic local logging systems.
 
 **2. Cloud Development Environment**
 
