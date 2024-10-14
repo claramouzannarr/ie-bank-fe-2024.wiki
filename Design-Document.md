@@ -230,11 +230,11 @@ In the event of a failed deployment in UAT or production, the previous working v
 
 **0. FR0: Display Homepage**
 
-**Description:** The system shall display a homepage with a welcome message, brief information about the platform, and a Manage Accounts button to navigate to the account management section.
+* **Description:** The system shall display a homepage with a welcome message, brief information about the platform, and a Manage Accounts button to navigate to the account management section.
 
-**Input:** No input is required for the homepage itself, but user interaction is needed to click the "Manage Accounts" button.
+* **Input:** No input is required for the homepage itself, but user interaction is needed to click the "Manage Accounts" button.
 
-**Processing:** When the homepage is accessed, the frontend loads the welcome content and displays a call-to-action button for managing accounts.
+* **Processing:** When the homepage is accessed, the frontend loads the welcome content and displays a call-to-action button for managing accounts.
 
 **1. FR1: Account Creation**
 
@@ -275,27 +275,31 @@ In the event of a failed deployment in UAT or production, the previous working v
 
 <img width="599" alt="Screenshot 2024-10-14 at 18 14 00" src="https://github.com/user-attachments/assets/633f2f4a-3d4f-4304-9e46-66f56b44d141">
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 # Non-functional requirements
 
 ## Security
 
 The security of the IE Bank Corp bank account management system is critical to ensure the confidentiality, integrity, and availability of sensitive banking data. The following are the five key non-functional security requirements that apply across all environments: local development, cloud development, UAT, and production.
+
+**1. NFR1: HTTPS and SSL/TLS Encryption**
+* Requirement:All communications between the frontend, backend, and database must be encrypted using HTTPS with SSL/TLS certificates. Insecure protocols such as HTTP must be disabled.
+* Application: Enabled by configuring Azure App Service to enforce HTTPS and SSL/TLS encryption for all connections.
+
+**2. NFR2: Role-Based Access Control (RBAC)**
+* Requirement: Azure Active Directory (AD) will manage user authentication and authorization to ensure that only authorized personnel can access the system, particularly the database and sensitive information.
+* Application: RBAC will enforce specific permissions based on user roles, with separate permissions for developers, administrators, and general users.
+
+**NFR3: IP Whitelisting**
+* Requirement: Network access to the system must be restricted by IP address, only allowing authorized IP ranges to access the backend and database.
+* Application: This will be configured via Azure Network Security Groups (NSGs) and Azure Firewall.
+
+**NFR4: Azure Key Vault for Secrets Management**
+* Requirement: Sensitive data such as API keys, credentials, and encryption keys must be securely stored and managed through Azure Key Vault.
+*Application: The system will fetch secrets securely from Azure Key Vault, ensuring that sensitive information is never hardcoded in source code or configuration files.
+
+**NFR5: Protection Against Attacks**
+* Requirement: The application must be protected against Distributed Denial of Service (DDoS) attacks and unauthorized network access using * Azure DDoS Protection and Azure Firewall.
+* Application: Enabled through Azure’s DDoS protection standard to monitor and mitigate network threats in real-time.
 
 
 
