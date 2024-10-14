@@ -157,32 +157,32 @@ The proposed system requires three primary environments to ensure smooth develop
 **Purpose**: This environment is used by developers to build and test new features locally before pushing code to the cloud. It is a simplified setup that allows for quick iteration and debugging without the need for cloud services.
 
 **Components:**
->   **Frontend:** Runs locally on localhost using Vue.js and Node.js.
->   **Backend:** Also runs on localhost, using Python (Flask) for handling API requests and processing business logic.
->   **Database:** A local version of the database, typically SQLite, is used for fast, lightweight data storage during development.
->   **Monitoring:** Minimal monitoring is performed, often through simple console logs or basic local logging systems.
+   * **Frontend:** Runs locally on localhost using Vue.js and Node.js.
+   * **Backend:** Also runs on localhost, using Python (Flask) for handling API requests and processing business logic.
+   * **Database:** A local version of the database, typically SQLite, is used for fast, lightweight data storage during development.
+   * **Monitoring:** Minimal monitoring is performed, often through simple console logs or basic local logging systems.
 
 **2. Cloud Development Environment**
 
 **Purpose:** This environment is used to integrate and test the application in the cloud, replicating the production environment without exposing it to end-users. It helps developers test real-world cloud performance and ensure compatibility between frontend, backend, and database services.
 
 **Components:**
-> **Frontend:** Deployed on Azure App Service, running the Vue.js frontend with auto-scaling configurations similar to production.
-> **Backend: **Deployed on Azure App Service as well, running the Flask API.
-> **Database: **Uses Azure PostgreSQL, just like in production, allowing for integration testing.
-> ** Monitoring:** Azure Application Insights is enabled to monitor performance and logs, though it may not be as intensive as in production.
+ * **Frontend:** Deployed on Azure App Service, running the Vue.js frontend with auto-scaling configurations similar to production.
+ * **Backend: **Deployed on Azure App Service as well, running the Flask API.
+ * **Database: **Uses Azure PostgreSQL, just like in production, allowing for integration testing.
+ * ** Monitoring:** Azure Application Insights is enabled to monitor performance and logs, though it may not be as intensive as in production.
 
 **3. User Acceptance Test (UAT) Environment**
 
 **Purpose:** The UAT environment is where business analysts and testers validate the application before it is deployed to production. It closely mimics the production environment, ensuring any bugs or issues found in UAT can be addressed before the final release.
 
 **Components:**
-> **Frontend:** Hosted on Azure App Service, with full scalability and performance configurations to simulate production usage.
-> **Backend:** Hosted on Azure App Service with identical configurations to production.
-> **Database:** Azure PostgreSQL is used for storing all test data, configured to match the production database setup.
-> **Monitoring:** Full Azure Application Insights is enabled to track any issues or performance degradation during testing.
-> **Security:** Azure AD is used for authentication, ensuring that only authorized testers can access the environment.
-> **Secrets Management:** Azure Key Vault provides secure credentials for the backend to access the database and other services.
+ * **Frontend:** Hosted on Azure App Service, with full scalability and performance configurations to simulate production usage.
+ * **Backend:** Hosted on Azure App Service with identical configurations to production.
+ * **Database:** Azure PostgreSQL is used for storing all test data, configured to match the production database setup.
+ * **Monitoring:** Full Azure Application Insights is enabled to track any issues or performance degradation during testing.
+ * **Security:** Azure AD is used for authentication, ensuring that only authorized testers can access the environment.
+ * **Secrets Management:** Azure Key Vault provides secure credentials for the backend to access the database and other services.
 
 
 
