@@ -83,10 +83,12 @@ The following tools are required for development:
 These tools are non-negotiable as they are essential to maintain consistency across all development environments.
 
 **Handling of Security Requirements**
-* Encryption: All sensitive data, particularly banking information, must be encrypted using AES-256 encryption at rest and TLS 1.2/1.3 for data in transit.
-* Authentication and Authorization: Secure protocols such as OAuth 2.0 or JWT (JSON Web Tokens) must be used for user authentication and authorization.
 * Azure Security Services: The application will utilize Azure’s built-in security features such as Azure Key Vault for managing secrets and * * * Azure AD (Active Directory) for user identity management.
 * Penetration Testing: The project includes a mandatory penetration test during the final stages of UAT to identify and mitigate any security vulnerabilities before the application is deployed to production.
+
+**Additional security requirements for best practices: **
+* Encryption: All sensitive data, particularly banking information, must be encrypted using AES-256 encryption at rest and TLS 1.2/1.3 for data in transit.
+* Authentication and Authorization: Secure protocols such as OAuth 2.0 or JWT (JSON Web Tokens) must be used for user authentication and authorization.
 
 **Potential Risks**
 * Technological advancements: The project assumes no major version upgrades or deprecations of core technologies (e.g., Vue.js, Python, or SQLAlchemy) during development. Any significant updates could introduce risks of incompatibility or require reworking parts of the system, impacting both the schedule and budget.
