@@ -431,6 +431,21 @@ System maintenance and support ensure the system runs smoothly with minimal down
 
 <img width="553" alt="Screenshot 2024-10-14 at 20 18 20" src="https://github.com/user-attachments/assets/66af036f-dddd-42a4-9dbd-051917ae8ead">
 
+# Software Quality Assurance (SQA) requirements
+
+## Test plan
+
+The testing approach for the Bank Account Management System will include a combination of Functional Testing, Unit Testing, and User Acceptance Testing (UAT). The main goal is to ensure that the system meets both the functional and non-functional requirements, ensuring robustness, security, and usability. We will employ automated testing tools such as Pytest for backend testing and Postman for API testing, as well as manual testing for certain edge cases.
+
+**2. Functional Testing**
+
+Functional Testing will validate that all key system features work correctly as per the system requirements. This includes tests related to account creation, editing, deleting, and viewing.
+
+*** test_get_accounts:** Validates that a GET request to the /accounts endpoint retrieves the account data successfully. This test checks for a 200 OK response and ensures that the correct account data is returned.
+*** test_create_account: **Verifies that a valid POST request to the /accounts endpoint creates a new account and returns a 201 Created response. This ensures that account creation is functioning correctly.
+*** test_create_account_missing_fields:** Ensures that if required fields (e.g., account name, country) are missing in the account creation request, the system returns a 400 Bad Request response. This test checks for proper input validation.
+*** test_delete_account:** Ensures that when a DELETE request is sent to /accounts/:id, the account is successfully deleted from the system, and a 204 No Content response is returned, confirming account deletion.
+*** test_edit_account_name:** Validates that an account’s name can be successfully updated with a PUT request to /accounts/:id, and a 200 OK response is returned.
 
 
 
