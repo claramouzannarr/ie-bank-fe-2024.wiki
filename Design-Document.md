@@ -451,6 +451,57 @@ Functional Testing will validate that all key system features work correctly as 
 
 * **test_edit_account_name:** Validates that an account’s name can be successfully updated with a PUT request to /accounts/:id, and a 200 OK response is returned.
 
+**3. Unit Testing**
+
+Unit Testing will ensure that individual components of the system, such as models and functions, are working correctly in isolation. These tests focus on the Account model and ensure the correctness of its behavior.
+
+* **test_create_account_model:** Verifies that when an account is created, all required fields (e.g., name, account_number, balance, status, and country) are correctly initialized. The account_number should be auto-generated, the balance should start at zero, and the status should default to "Active".
+
+* **test_edit_account_model:** Ensures that editing an account's name works correctly by verifying that only the name field is updated, while other fields like account_number and balance remain unchanged.
+
+* **test_account_deletion_model:** Confirms that when an account is deleted from the system, all related data is removed and no longer accessible.
+
+* **test_view_account_details:** Ensures that when a specific account is requested, the correct data (e.g., name, balance, status) is returned and matches the expected output.
+
+**4. User Acceptance Testing (UAT)**
+
+The User Acceptance Testing (UAT) phase will involve real users interacting with the system in an environment that closely resembles production. This phase ensures that the application not only works as expected but also meets user requirements and delivers a satisfactory user experience.
+
+* **UAT for Account Creation:** Users will create new accounts through the frontend UI, testing whether the system provides a smooth and intuitive experience. They will verify that new accounts appear in the list of accounts and that account details are correct.
+
+* **UAT for Account Deletion:** Users will delete an account and confirm that it is no longer visible or accessible in the system, with appropriate confirmation messages displayed.
+
+* **UAT for Account Editing: **Users will edit an existing account’s name and confirm that the new name is reflected in the account list and details.
+
+Any bugs, unexpected behaviors, or missing functionalities discovered during UAT will be documented, and the relevant issues will be addressed before deployment.
+
+**5. Tests to Be Performed**
+
+The following tests will be developed and executed as part of the system’s testing process:
+
+**Backend API Tests:**
+* test_get_accounts: GET request to /accounts to retrieve accounts.
+* test_create_account: POST request to /accounts to create a new account.
+* test_create_account_missing_fields: Tests input validation.
+* test_delete_account: DELETE request to remove an account.
+* test_edit_account_name: PUT request to update an account’s name.
+
+**Model Unit Tests:**
+* test_create_account_model: Tests account creation behavior.
+* test_edit_account_model: Tests account editing behavior.
+* test_account_deletion_model: Ensures account deletion works.
+* test_view_account_details: Tests that account details are displayed correctly.
+
+**Frontend Tests:**
+UI Testing for account creation, deletion, and editing. Ensuring that buttons, forms, and input fields behave as expected.
+
+**6. Tools Used for Testing**
+
+* Pytest: For automated backend unit and functional testing.
+* Postman: For manual testing of the API endpoints and verifying that responses match expectations.
+* Jest/Vue Test Utils: For testing frontend components, ensuring UI functionality works as expected.
+
+
 
 
 
