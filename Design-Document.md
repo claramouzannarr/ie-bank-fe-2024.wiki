@@ -289,17 +289,40 @@ The security of the IE Bank Corp bank account management system is critical to e
 * Requirement: Azure Active Directory (AD) will manage user authentication and authorization to ensure that only authorized personnel can access the system, particularly the database and sensitive information.
 * Application: RBAC will enforce specific permissions based on user roles, with separate permissions for developers, administrators, and general users.
 
-**NFR3: IP Whitelisting**
+**3. NFR3: IP Whitelisting**
 * Requirement: Network access to the system must be restricted by IP address, only allowing authorized IP ranges to access the backend and database.
 * Application: This will be configured via Azure Network Security Groups (NSGs) and Azure Firewall.
 
-**NFR4: Azure Key Vault for Secrets Management**
+**4. NFR4: Azure Key Vault for Secrets Management**
 * Requirement: Sensitive data such as API keys, credentials, and encryption keys must be securely stored and managed through Azure Key Vault.
 *Application: The system will fetch secrets securely from Azure Key Vault, ensuring that sensitive information is never hardcoded in source code or configuration files.
 
-**NFR5: Protection Against Attacks**
+**5. NFR5: Protection Against Attacks**
 * Requirement: The application must be protected against Distributed Denial of Service (DDoS) attacks and unauthorized network access using * Azure DDoS Protection and Azure Firewall.
 * Application: Enabled through Azure’s DDoS protection standard to monitor and mitigate network threats in real-time.
+
+## Availability and Reliability 
+Availability ensures the system is operational when needed, while reliability ensures that the system operates without failures for a specified period.
+
+**NFR6: Redundancy Across Multiple Regions**
+* Requirement: The system must be deployed across multiple Azure regions to ensure redundancy and eliminate single points of failure.
+* Application: Use of Azure’s Availability Zones ensures that the system remains operational even if one data center fails.
+
+**NFR7: Automatic Failover**
+* Requirement: Automatic failover between regions must be configured to maintain system operations during regional outages.
+* Application: Azure App Service will handle failover automatically, and this will be tested monthly through simulated outages.
+
+**NFR8: Monitoring and Alerts**
+* Requirement: The system must be continuously monitored to detect performance issues or failures, with alerts sent to the support team within 15 minutes of detection.
+* Application: Azure Monitor and Azure Application Insights will be used to monitor system health, performance, and generate real-time alerts.
+
+**NFR9: Daily Backups**
+* Requirement: All data must be backed up daily, with backups stored across multiple Azure regions to ensure quick recovery in case of failure.
+* Application: Azure Backup will handle automated backups of the PostgreSQL database, with data stored in geo-redundant storage.
+
+**NFR10: Reliability (MTBF and MTTR)**
+* Requirement: The system must aim for a Mean Time Between Failures (MTBF) of at least 200 hours and a Mean Time to Repair (MTTR) of no more than 30 minutes to minimize downtime.
+* Application: Regular stress testing will verify the system’s ability to handle high loads and recover quickly from failures.
 
 
 
