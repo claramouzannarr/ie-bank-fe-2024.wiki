@@ -168,8 +168,8 @@ The proposed system requires three primary environments to ensure smooth develop
 
 **Components:**
  * **Frontend:** Deployed on Azure App Service, running the Vue.js frontend with auto-scaling configurations similar to production.
- * **Backend:Deployed on Azure App Service as well, running the Flask API.
- * **Database: **Uses Azure PostgreSQL, just like in production, allowing for integration testing.
+ * **Backend:**Deployed on Azure App Service as well, running the Flask API.
+ * **Database:**Uses Azure PostgreSQL, just like in production, allowing for integration testing.
  * ** Monitoring:** Azure Application Insights is enabled to monitor performance and logs, though it may not be as intensive as in production.
 
 ### **3. User Acceptance Test (UAT) Environment**
