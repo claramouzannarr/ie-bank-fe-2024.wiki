@@ -324,6 +324,31 @@ Availability ensures the system is operational when needed, while reliability en
 * Requirement: The system must aim for a Mean Time Between Failures (MTBF) of at least 200 hours and a Mean Time to Repair (MTTR) of no more than 30 minutes to minimize downtime.
 * Application: Regular stress testing will verify the system’s ability to handle high loads and recover quickly from failures.
 
+## Recoverability 
+
+Recoverability focuses on the ability of the system to restore operations and minimize data loss after failures or disasters.
+
+**NFR11: Automated Frequent Backups**
+* Requirement: The system shall perform automated backups every 30 minutes to ensure minimal data loss during an outage or failure.
+* Application: Azure Backup will automatically back up critical data and the database, with data stored in multiple geographic regions.
+
+**NFR12: Recovery Time Objective (RTO)**
+* Requirement: The system must be fully restored and operational within 30 minutes after a failure or disaster.
+* Application: Azure Site Recovery will be used for rapid failover and disaster recovery.
+
+**NFR13: Geographic Redundancy**
+**Requirement:** Critical data and services must be replicated across multiple Azure regions to ensure quick failover in the event of a regional data center failure.
+**Application:** Azure PostgreSQL and Azure Blob Storage will ensure data is geo-replicated.
+
+**NFR14: Disaster Recovery Plan (DRP)**
+* Requirement: A comprehensive Disaster Recovery Plan (DRP) must be maintained and regularly tested to ensure the system can recover from various failure scenarios.
+* Application: Quarterly disaster recovery simulations will be conducted to ensure that the system and personnel are prepared.
+
+**NFR15: Continuous Monitoring of System Health**
+*Requirement: Azure Monitor will track system performance and alert administrators immediately if a failure occurs, ensuring swift recovery actions are initiated.
+* Application: Monitoring tools will detect system anomalies and generate alerts for immediate corrective actions.
+
+
 
 
 
