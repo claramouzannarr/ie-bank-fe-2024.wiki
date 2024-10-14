@@ -41,6 +41,66 @@ IE Bank Corp is currently upgrading its bank account management system to enhanc
 * Continuous and uninterrupted access to GitHub for code repositories, workflows, and version control is assumed.
 * External APIs or third-party services (if required) are assumed to be available throughout the development and deployment phases.
 
+## Constraints
+
+The development of the IE Bank Corp bank account management system is subject to several key constraints that limit the available design alternatives. These constraints are critical to the successful completion of the project and must be adhered to throughout the development process.
+
+**Standards Imposed on the Solution**
+* The system must comply with Azure cloud infrastructure standards, specifically adhering to Azure App Services, Azure PostgreSQL, and Application Insights for monitoring.
+* The application must meet banking industry compliance standards such as PCI DSS (Payment Card Industry Data Security Standard) and GDPR (General Data Protection Regulation) for secure data processing and storage.
+* Encryption standards must be strictly followed, ensuring that sensitive financial information is encrypted both at rest and in transit using industry-standard protocols (e.g., TLS for secure communications).
+
+**Schedule**
+* Development Timeline: The project has a 6-month timeline, starting from the initial development phase to the full deployment in the production environment. This includes the following key milestones:
+   * Month 1-2: Frontend and backend development, ensuring the core functionalities (homepage, account creation with country field) are implemented.
+   * Month 3: User Acceptance Testing (UAT) setup and integration with Azure.
+   * Month 4: Internal testing, bug fixes, and security audits.
+   * Month 5: UAT phase where business analysts will test the application.
+   * Month 6: Final adjustments based on UAT feedback, followed by production deployment.
+Note: Delays in any of these stages may affect the overall release schedule, with no additional time allocated for extensions.
+
+**Budget**
+* Total Budget: The project has a total allocated budget of $100,000 for the development and deployment of the bank account management system. The breakdown includes:
+   * Azure Cloud Services: Approximately $30,000 is allocated for Azure services, including App Services, Azure PostgreSQL, and Application Insights for monitoring.
+   * Development Resources: $50,000 is allocated for developer salaries, split across frontend, backend, and infrastructure teams.
+   * Testing and QA: $10,000 is reserved for testing and quality assurance, including automated testing tools and UAT.
+   * Contingency: A $10,000 contingency fund is reserved for any unforeseen expenses (e.g., additional cloud resources or unexpected security audits).
+The budget cannot be exceeded, and all development must be completed within these financial constraints. Overspending could jeopardize the project's completion.
+
+**Preferred Software Programming Language(s)**
+The application must be developed using:
+* Frontend: Vue.js for building the user interface.
+* Backend: Python with Flask for RESTful API development.
+* Database: SQLAlchemy ORM with Azure PostgreSQL for database management.
+* No other programming languages will be considered to ensure compatibility and maintainability across the system.
+
+**Required Development Tools**
+The following tools are required for development:
+* Visual Studio Code (VSCode): The primary Integrated Development Environment (IDE) for all developers.
+* GitHub: For version control and GitHub Actions for continuous integration/continuous deployment (CI/CD) pipelines.
+* Azure CLI: For managing and deploying cloud resources to Azure.
+* Node.js and NPM: For managing frontend dependencies and building the application.
+* pytest for backend testing and Jest for frontend testing.
+These tools are non-negotiable as they are essential to maintain consistency across all development environments.
+
+**Handling of Security Requirements**
+* Encryption: All sensitive data, particularly banking information, must be encrypted using AES-256 encryption at rest and TLS 1.2/1.3 for data in transit.
+* Authentication and Authorization: Secure protocols such as OAuth 2.0 or JWT (JSON Web Tokens) must be used for user authentication and authorization.
+* Azure Security Services: The application will utilize Azure’s built-in security features such as Azure Key Vaultfor managing secrets and * * * Azure AD (Active Directory) for user identity management.
+* Penetration Testing: The project includes a mandatory penetration test during the final stages of UAT to identify and mitigate any security vulnerabilities before the application is deployed to production.
+
+**Potential Risks**
+* Technological advancements: The project assumes no major version upgrades or deprecations of core technologies (e.g., Vue.js, Python, or SQLAlchemy) during development. Any significant updates could introduce risks of incompatibility or require reworking parts of the system, impacting both the schedule and budget.
+* Resource availability: Unavailability of key personnel or necessary resources such as Azure infrastructure during critical phases could cause project delays. Backup personnel or resources should be identified early to mitigate this risk.
+* Cost overruns: Any unexpected increases in the cost of Azure services or additional resource needs beyond the allocated $100,000 budget could halt project development. This risk will be mitigated by close monitoring of Azure usage and budget reserves.
+
+**Policy and Regulation**
+* The application must comply with:
+* GDPR for any data related to European Union customers, ensuring appropriate data protection and privacy measures are in place.
+* PCI DSS for processing any banking-related information, ensuring secure transactions and data storage.
+* KYC and AML regulations (Know Your Customer and Anti-Money Laundering) in the regions where the bank operates, ensuring that all financial services meet local compliance requirements.
+
+
 
 
 
