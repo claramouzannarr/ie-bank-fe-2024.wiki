@@ -348,6 +348,33 @@ Recoverability focuses on the ability of the system to restore operations and mi
 * Requirement: Azure Monitor will track system performance and alert administrators immediately if a failure occurs, ensuring swift recovery actions are initiated.
 * Application: Monitoring tools will detect system anomalies and generate alerts for immediate corrective actions.
 
+## Business Continuity 
+
+Business continuity ensures that the organization can maintain essential operations and minimize the impact of a disaster.
+
+**NFR16: Geographically Distributed Backups**
+* Requirement: Account and transaction data must be backed up in multiple data centers located in different regions to protect against localized disasters.
+* Application: Azure PostgreSQL will replicate data across regions, and Azure Blob Storage will store backups in different locations.
+
+**NFR17: Load Balancing and Failover Servers**
+* Requirement: The system must include redundant servers and load balancers to automatically route traffic to operational components if a failure occurs.
+* Application: Azure Load Balancer and failover servers will handle traffic routing during disruptions.
+
+**NFR18: Regular Disaster Recovery Drills**
+* Requirement: Disaster recovery drills must be conducted quarterly to test the effectiveness of recovery plans and ensure staff is trained in their roles.
+* Application: Simulated failovers and drills will be managed through Azure Disaster Recovery tools.
+
+**NFR19: Communication Plan During Disasters**
+* Requirement: A clear communication plan must be in place to notify users about ongoing issues, recovery timelines, and alternative ways to access services during a disaster.
+* Application: Real-time notifications will be sent to users via email or SMS using Azure Communication Services.
+
+**NFR20: Service Level Agreements (SLAs)**
+* Requirement: The system must meet defined SLAs, ensuring 99.9% uptime and recovery times of less than 30 minutes for critical failures.
+* Application: SLAs will be enforced through Azure’s uptime guarantees and regularly tested.
+
+
+
+
 
 
 
