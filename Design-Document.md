@@ -409,7 +409,7 @@ System maintenance and support ensure the system runs smoothly with minimal down
 
 # Software Modeling 
 
-**Use Case and Sequential model**
+## **Use Case and Sequential model**
 
 **1. Create account**
 
@@ -418,6 +418,11 @@ System maintenance and support ensure the system runs smoothly with minimal down
 **2. Edit account**
 
 <img width="805" alt="Screenshot 2024-10-14 at 19 11 02" src="https://github.com/user-attachments/assets/74ccedca-24ef-4f89-bf27-6989a372c1bb">
+
+**3. Delete account**
+
+<img width="809" alt="Screenshot 2024-10-14 at 19 18 26" src="https://github.com/user-attachments/assets/f74636e6-bffa-4bc1-977d-8df740835bd4">
+
 
 
 
