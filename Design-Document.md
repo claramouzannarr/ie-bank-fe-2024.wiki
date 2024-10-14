@@ -152,7 +152,7 @@ This diagram represents the infrastructure architecture design of the IE Bank Co
 
 The proposed system requires three primary environments to ensure smooth development, testing, and production deployment. Each environment serves a different purpose and is composed of specific infrastructure components.
 
-**1. Local Development Environment**
+### **1. Local Development Environment**
 
 **Purpose**: This environment is used by developers to build and test new features locally before pushing code to the cloud. It is a simplified setup that allows for quick iteration and debugging without the need for cloud services.
 
@@ -162,17 +162,17 @@ The proposed system requires three primary environments to ensure smooth develop
    * **Database:** A local version of the database, typically SQLite, is used for fast, lightweight data storage during development.
    * **Monitoring:** Minimal monitoring is performed, often through simple console logs or basic local logging systems.
 
-**2. Cloud Development Environment**
+### **2. Cloud Development Environment**
 
 **Purpose:** This environment is used to integrate and test the application in the cloud, replicating the production environment without exposing it to end-users. It helps developers test real-world cloud performance and ensure compatibility between frontend, backend, and database services.
 
 **Components:**
  * **Frontend:** Deployed on Azure App Service, running the Vue.js frontend with auto-scaling configurations similar to production.
- * **Backend: **Deployed on Azure App Service as well, running the Flask API.
+ * **Backend:Deployed on Azure App Service as well, running the Flask API.
  * **Database: **Uses Azure PostgreSQL, just like in production, allowing for integration testing.
  * ** Monitoring:** Azure Application Insights is enabled to monitor performance and logs, though it may not be as intensive as in production.
 
-**3. User Acceptance Test (UAT) Environment**
+### **3. User Acceptance Test (UAT) Environment**
 
 **Purpose:** The UAT environment is where business analysts and testers validate the application before it is deployed to production. It closely mimics the production environment, ensuring any bugs or issues found in UAT can be addressed before the final release.
 
