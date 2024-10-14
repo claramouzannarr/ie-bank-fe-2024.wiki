@@ -236,7 +236,7 @@ In the event of a failed deployment in UAT or production, the previous working v
 
 * **Output:** Account details will be stored in Azure PostgreSQL, and a success message will be displayed on the frontend.
 
-**FR2: Account Deletion**
+**2. FR2: Account Deletion**
 
 * **Description: **The system shall allow authorized users to delete an account.
 
@@ -244,7 +244,7 @@ In the event of a failed deployment in UAT or production, the previous working v
 
 * **Output:** The account will be removed from the database, and an audit log will be generated.
 
-**FR3: Update Account Details**
+**3. FR3: Update Account Details**
 
 * **Description:** The system shall allow users to update their account details such as their name.
 
@@ -252,7 +252,7 @@ In the event of a failed deployment in UAT or production, the previous working v
 
 * **Output:** Updated account information is saved to the database.
 
-**FR4: View Account Information**
+**4. FR4: View Account Information**
 
 * **Description:** The system shall allow users to view their account details.
 
