@@ -113,6 +113,42 @@ The IE Bank Corp bank account management system is composed of **three key compo
 * Frontend-Backend Interface: The frontend communicates with the backend over HTTP/HTTPS via RESTful API requests. The API endpoints allow users to create accounts, submit data, and retrieve bank account information.
 * Backend-Database Interface: The backend communicates with the Azure PostgreSQL database using SQLAlchemy, ensuring seamless handling of CRUD operations on bank account data.
 
+## Infrastructure Architecture design
+
+<img width="581" alt="Screenshot 2024-10-14 at 15 34 05" src="https://github.com/user-attachments/assets/e325c04c-a7ec-40ec-ac8c-abb0c3405f0f">
+
+This diagram represents the infrastructure architecture design of the IE Bank Corp bank account management system, hosted on Azure. The system is deployed across three environments: Development, User Acceptance Testing (UAT), and Production, with similar architecture across these environments to ensure consistency in testing and deployment.
+
+**Components:**
+
+1. Frontend (Azure App Service):
+* The frontend is a Vue.js application hosted on Azure App Service.
+* It handles all user interactions, including bank account creation and management.
+* Communication between the frontend and backend occurs over HTTPS, ensuring secure data transmission.
+
+2. Backend (Azure App Service):
+* The backend is a Python Flask application also hosted on Azure App Service.
+* It manages business logic, processes incoming requests from the frontend, and interacts with the database for data retrieval and storage.
+* Azure Key Vault provides secure credentials to the backend for database access.
+
+3. Azure PostgreSQL (Database):
+* Azure PostgreSQL is used to store all the bank account-related data, including the new 'Country' field.
+* The backend communicates with the database over a secure connection, using SQLAlchemy as the ORM to perform CRUD operations.
+* Automated backups and high availability configurations are enabled to ensure data resilience.
+
+4. Azure Application Insights (Monitoring):
+* Both the frontend and backend are monitored using Azure Application Insights.
+* This service tracks performance metrics, error logs, and provides real-time diagnostics to ensure system reliability.
+
+5. Azure Active Directory (Authentication):
+* Azure AD is responsible for managing user authentication and identity verification.
+* The frontend interacts with Azure AD to authenticate users before accessing the backend services.
+
+6. Azure Key Vault (Secrets Management):
+* Azure Key Vault securely stores sensitive information such as database connection strings and API keys.
+* The backend retrieves these credentials as needed to interact with the database and other services.
+
+
 
 
 
