@@ -104,13 +104,14 @@ These tools are non-negotiable as they are essential to maintain consistency acr
 
 ## System context
 
-The IE Bank Corp bank account management system is composed of three key components:
-•	Frontend: The user interface is developed using Vue.js and hosted in the frontend repository here. It provides features such as account creation, submission of account details (including the new 'Country' field), and displays the homepage. The frontend communicates with the backend via RESTful API calls.
-•	Backend: The backend, developed using Python (Flask), handles the business logic and API endpoints. It is responsible for processing requests from the frontend, interacting with the database, and managing data flows. The backend code is located in the repository here.
-•	Database: The system uses Azure PostgreSQL to store bank account data, including the new 'Country' field added as part of the new requirements. The backend interacts with the database using SQLAlchemy ORM.
-Component Interfaces:
-•	Frontend-Backend Interface: The frontend communicates with the backend over HTTP/HTTPS via RESTful API requests. The API endpoints allow users to create accounts, submit data, and retrieve bank account information.
-•	Backend-Database Interface: The backend communicates with the Azure PostgreSQL database using SQLAlchemy, ensuring seamless handling of CRUD operations on bank account data.
+The IE Bank Corp bank account management system is composed of **three key components**:
+* Frontend: The user interface is developed using Vue.js and hosted in the frontend repository here. It provides features such as account creation, submission of account details (including the new 'Country' field), and displays the homepage. The frontend communicates with the backend via RESTful API calls.
+* Backend: The backend, developed using Python (Flask), handles the business logic and API endpoints. It is responsible for processing requests from the frontend, interacting with the database, and managing data flows. The backend code is located in the repository here https://github.com/claramouzannarr/ie-bank-be-2024.git. 
+* Database: The system uses Azure PostgreSQL to store bank account data, including the new 'Country' field added as part of the new requirements. The backend interacts with the database using SQLAlchemy ORM.
+
+**Component Interfaces:**
+* Frontend-Backend Interface: The frontend communicates with the backend over HTTP/HTTPS via RESTful API requests. The API endpoints allow users to create accounts, submit data, and retrieve bank account information.
+* Backend-Database Interface: The backend communicates with the Azure PostgreSQL database using SQLAlchemy, ensuring seamless handling of CRUD operations on bank account data.
 
 
 
