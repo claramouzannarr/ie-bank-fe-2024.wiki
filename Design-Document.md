@@ -337,8 +337,8 @@ Recoverability focuses on the ability of the system to restore operations and mi
 * Application: Azure Site Recovery will be used for rapid failover and disaster recovery.
 
 **NFR13: Geographic Redundancy**
-**Requirement:** Critical data and services must be replicated across multiple Azure regions to ensure quick failover in the event of a regional data center failure.
-**Application:** Azure PostgreSQL and Azure Blob Storage will ensure data is geo-replicated.
+* Requirement: critical data and services must be replicated across multiple Azure regions to ensure quick failover in the event of a regional data center failure.
+* Application: Azure PostgreSQL and Azure Blob Storage will ensure data is geo-replicated.
 
 **NFR14: Disaster Recovery Plan (DRP)**
 * Requirement: A comprehensive Disaster Recovery Plan (DRP) must be maintained and regularly tested to ensure the system can recover from various failure scenarios.
