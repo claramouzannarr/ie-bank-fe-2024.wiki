@@ -225,52 +225,122 @@ In the event of a failed deployment in UAT or production, the previous working v
 
 # Functional requirements
 
-
-
 **Account Management**
 
-**0. FR0: Display Homepage**
+**1 - Create Account**
+Description: Users must be able to create a bank account.
+Input: Users must manually enter their data (full name, country, currency.
+Validation: Ensure all entered details are valid.
+Output: The user's bank account is created, and a notification of verification is displayed on the screen.
+Processing Requirements: Error handling for invalid inputs.
 
-* **Description:** The system shall display a homepage with a welcome message, brief information about the platform, and a Manage Accounts button to navigate to the account management section.
+**2 - Delete Account**
+Description: Users are able to delete their accounts from the system.
+Input: The user selects "delete".
+Validation: Ensure the account has been removed from data stores.
+Output: A confirmation message and removal of the account from the system.
 
-* **Input:** No input is required for the homepage itself, but user interaction is needed to click the "Manage Accounts" button.
+**3 - Login**
+Description: Existing users are able to log into their accounts in the system.
+Input: User’s username and password.
+Validation: Ensure the user has entered the correct credentials.
+Output: The home page of the user account has user details.
+Processing Requirements: Error handling for incorrect/unknown credentials.
 
-* **Processing:** When the homepage is accessed, the frontend loads the welcome content and displays a call-to-action button for managing accounts.
+**4 - User Logout from Session**
+Description: The system must allow users to log out of their session.
+Input: User pressing the logout button.
+Output: The user is logged out, and the session is terminated.
+Processing Requirements: Terminate the session and redirect to the general homepage.
 
-**1. FR1: Account Creation**
+**5 - Change Username/Password**
+Description: The system allows users to change their password or username.
+Input: Manually entered data by user - (email, new password/username).
+Validation: Ensure the email exists, the user has a valid account, and the password/username meets requirements.
+Output: Confirmation message of the change.
+Processing Requirements: Validity checks for email, strong password, and username uniqueness. Error handling for invalid email or weak password/unavailable username.
 
-* **Description:** The system shall allow users to create new bank accounts with required fields such as account name, and currency, and the new Country field.
+**6 - Notifications**
+Description: The system notifies users with important information (e.g., recent transactions, deposits).
+Output: Email notification.
+Processing Requirements: Notifications are triggered based on predefined events.
 
-* **Input:** Manual data entry via a form on the frontend.
+**7 - Two-Factor Authentication**
+Description: The system requires two-factor authentication for account login and money transfers.
+Input: Verification code entered by the user.
+Validation: Ensure the code entered is valid.
+Output: The user is allowed to proceed with the action.
 
-* **Processing:** The account will be assigned a unique account number.
+**8 - Deposit into Account**
+Description: Users can deposit money into their bank accounts.
+Input: The user enters the amount to be deposited.
+Validation: Ensure the amount is greater than zero.
+Output: Account balance is updated, and a confirmation notification is sent via email.
+Processing Requirements: Error handling for invalid amounts.
 
-* **Output:** Account details will be stored in Azure PostgreSQL, and a success message will be displayed on the frontend.
+**9 - Transfer Money**
+Description: Users can transfer money to other users' accounts.
+Input: Amount of money to transfer and recipient details.
+Validation: Ensure the user has sufficient funds and the recipient is a valid user.
+Output: Updated balances for both accounts and a confirmation message.
+Processing Requirements: Ensure the recipient account exists and the sender has sufficient funds. Error handling for insufficient funds or invalid recipient.
 
-**2. FR2: Account Deletion**
+**10 - Withdraw from Account**
+Description: Users can withdraw money from their bank accounts.
+Input: The user enters the amount to withdraw.
+Validation: Ensure the amount requested is available in the account and is greater than zero.
+Output: Updated account balance and a confirmation message sent via email.
+Processing Requirements: Error handling for insufficient funds.
 
-* **Description: **The system shall allow authorized users to delete an account.
+**11 - Add a Limit on Max Transactions per Day**
+Description: The system allows users to set a maximum transaction limit per day.
+Input: Maximum amount entered by the user.
+Validation: Ensure the limit is greater than zero.
 
-* **Input:** Go to action field and press the Delete button.
+**12 - See Transaction History**
+Description: The system allows users to see their transaction history with the date, amount, and description.
+Input: 'See transaction history' button pressed by the user.
+Output: A list of the user's transactions ordered by the latest transaction first.
 
-* **Output:** The account will be removed from the database, and an audit log will be generated.
+**13 - Request Money from Another Account**
+Description: Users can request money from another user in the same banking system.
+Input: User selects the amount and the account from which they are requesting money.
+Output: The recipient receives a request notification, and the transaction is completed once the recipient approves the request.
 
-**3. FR3: Update Account Details**
+**14 - Create a Savings Account**
+Description: The system allows users to create a savings account, separate from their main account.
+Input: User selects the option to create a savings account.
+Output: A new savings account is created and displayed in the user's list of accounts.
 
-* **Description:** The system shall allow users to update their account details such as their name.
+**15 - View Account Details**
+Description: Users can view all the information about their account, including the account number, current balance, interest rates, and recent activity.
+Input: User selects an account to view.
+Output: The system displays the full account details, including transaction history.
 
-* **Input:** Updated account information from the frontend.
+**16 - Edit Account Details**
+Description: The system allows users to edit their account details, including their country, name, and currency.
+Input: The user inputs the changes by selecting the "Edit" button.
+Output: The system updates the user's profile with the new details.
 
-* **Output:** Updated account information is saved to the database.
+**17 - Export/Download Transaction History**
+Description: Users can export or download their transaction history as a PDF.
+Input: User selects an account and a date range, and chooses to download the transaction history.
+Output: The system generates a downloadable file of the transaction history.
 
-**4. FR4: View Account Information**
+**18 - Set Up Automatic Payments**
+Description: Users can set up automatic payments for recurring bills (e.g., rent, utilities).
+Input: User selects an account, sets the recipient, amount, and schedule.
+Output: The system processes payments on set dates and notifies the user after completion.
 
-* **Description:** The system shall allow users to view their account details.
+**19 - Lock/Unlock Card**
+Description: Users can temporarily lock or unlock their bank card.
+Input: User selects the card to lock/unlock.
+Output: Card is locked, preventing transactions, or unlocked to allow transactions, with user notification.
 
-****Processing:**** Fetch the account details from the database based on the authenticated user's account.
-
-* **Output: **Display the account information in the frontend interface.
-
+**20 - Session Time-out**
+Description: After 30 minutes of inactivity, the session ends, the user is logged out, and a "session timeout" message is displayed.
+Input: No input for 30 minutes.
+Output: User is logged out of the account and the session-timeout message is displayed.
 
 > **Traceability Matrix**
 
