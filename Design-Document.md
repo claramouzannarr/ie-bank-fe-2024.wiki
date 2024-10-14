@@ -442,9 +442,13 @@ The testing approach for the Bank Account Management System will include a combi
 Functional Testing will validate that all key system features work correctly as per the system requirements. This includes tests related to account creation, editing, deleting, and viewing.
 
 *** test_get_accounts:** Validates that a GET request to the /accounts endpoint retrieves the account data successfully. This test checks for a 200 OK response and ensures that the correct account data is returned.
+
 *** test_create_account: **Verifies that a valid POST request to the /accounts endpoint creates a new account and returns a 201 Created response. This ensures that account creation is functioning correctly.
+
 *** test_create_account_missing_fields:** Ensures that if required fields (e.g., account name, country) are missing in the account creation request, the system returns a 400 Bad Request response. This test checks for proper input validation.
+
 *** test_delete_account:** Ensures that when a DELETE request is sent to /accounts/:id, the account is successfully deleted from the system, and a 204 No Content response is returned, confirming account deletion.
+
 *** test_edit_account_name:** Validates that an account’s name can be successfully updated with a PUT request to /accounts/:id, and a 200 OK response is returned.
 
 
