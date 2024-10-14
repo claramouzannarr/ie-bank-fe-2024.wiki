@@ -222,6 +222,47 @@ The release strategy is designed to ensure smooth transitions between the differ
 
 In the event of a failed deployment in UAT or production, the previous working version of the application is rolled back using Azure App Service Deployment Slots. This ensures minimal downtime and quick recovery from any issues.
 
+# Functional requirements
+
+**Account Management**
+
+**1. FR1: Account Creation**
+
+* **Description:** The system shall allow users to create new bank accounts with required fields such as account name, and currency, and the new Country field.
+* **Input:** Manual data entry via a form on the frontend.
+* **Processing:** Validate all fields (e.g., check for valid email format, non-empty strings for name and country). The account will be assigned a unique account number.
+Output: Account details will be stored in Azure PostgreSQL, and a success message will be displayed on the frontend.
+FR2: Account Deletion
+Description: The system shall allow authorized users to delete an account.
+Input: Account number and user authentication.
+Processing: Validate that the account exists, verify that the user has permissions to delete the account.
+Output: The account will be removed from the database, and an audit log will be generated.
+FR3: Update Account Details
+Description: The system shall allow users to update their account details such as email or country.
+Input: Updated account information from the frontend.
+Processing: Validate input, especially email format, and ensure no required fields are missing.
+Output: Updated account information is saved to the database.
+FR4: View Account Information
+Description: The system shall allow users to view their account details.
+Input: User authentication and account number.
+Processing: Fetch the account details from the database based on the authenticated user's account.
+Output: Display the account information in the frontend interface.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 # Non-functional requirements
 
 ## Security
